@@ -3,7 +3,8 @@
 
 # YawStar U-Tube Downloader
 
-**An advanced, modern, and user-friendly desktop application built with Python and PySide6 (Qt) for downloading high-quality videos, audio, and playlists from YouTube and thousands of supported websites using `yt-dlp`, `Deno`, and `ffmpeg`.**
+**An advanced, modern, and user-friendly desktop application built with Python and PySide6 (Qt) for downloading high-quality videos, audio, and playlists from YouTube and thousands of supported websites using `yt-dlp`, `Deno`, and `ffmpeg`. If you want to download the `Android` version, you can get it [here](https://github.com/YawStar/U-Tube-Downloader-Android)**
+
 **Download videos from YouTube, Facebook, Twitter/X, Bilibili and [1000+ websites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) with ease.**
 
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20macOS-blue)
